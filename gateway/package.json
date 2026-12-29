@@ -1,0 +1,1 @@
+{ "name": "aifusion-mes-gateway", "version": "1.0.0", "private": true, "type": "module", "scripts": { "start": "node gateway.mjs", "simulate": "node simulate.mjs" }, "engines": { "node": ">=20" }, "dependencies": { "mqtt": "^5.0.0" } }
